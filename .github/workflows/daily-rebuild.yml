@@ -3,16 +3,18 @@ name: Release (stories, rebuild and held changes go live together)
 # rebuilds and held changes ship. Work in progress waits on the `next` branch until the next slot. For an emergency, press
 # "Run workflow" with force = true, or push straight to this branch (Railway deploys any push at once).
 #
-# GitHub may run these lines late, so there are backups through to 05:02 IST. A late release is harmless: the home page
-# rotates by itself in the browser, and nothing links to a story before its page exists (see RELEASE-SCHEDULE.md).
+# A late release is harmless: the home page rotates by itself in the browser, and nothing links to a story
+# before its page exists (see RELEASE-SCHEDULE.md). "Is a release due?" no-ops once today's release has
+# already happened, so firing every 2 hours all day is safe - whichever firing lands first does the work.
+#
+# This used to be 6 backups packed into the midnight-to-5am-IST window. GitHub's scheduler turned out to
+# drop that whole cluster together on a lot of days (not just one attempt missing - all 6, most days it
+# happened). Spreading the attempts across the full day instead - the same fix already applied to
+# publish-drip.yml - means a bad patch of GitHub scheduling only costs a couple of hours' delay, not a
+# whole missed day.
 on:
   schedule:
-    - cron: '32 18 * * *'   # 00:02 IST: the daily release
-    - cron: '32 19 * * *'   # 01:02 IST  } backups: GitHub often runs scheduled jobs late or skips them.
-    - cron: '32 20 * * *'   # 02:02 IST  } A backup does nothing if the release already happened today.
-    - cron: '32 21 * * *'   # 03:02 IST
-    - cron: '32 22 * * *'   # 04:02 IST
-    - cron: '32 23 * * *'   # 05:02 IST
+    - cron: '47 */2 * * *'   # every 2 hours, all day
   workflow_dispatch:
     inputs:
       force:
