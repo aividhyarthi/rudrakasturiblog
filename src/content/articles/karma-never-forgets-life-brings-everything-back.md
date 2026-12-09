@@ -6,7 +6,8 @@ category: "karma"
 author: "Southwala Gita Desk"
 format: "Karma story"
 tldr: "Karma is not a cosmic timetable that guarantees identical rewards or punishments. It is a way to think about action, intention, consequences and the impressions we leave behind. The past may shape the present, but our choices today still matter."
-imageAlt: "Karma never forgets: a lone traveller walks towards a golden sunset beneath a banyan tree"
+image: "/images/karma-never-forgets-16x9.jpg"
+imageAlt: "A lone traveller walks towards a golden sunset beneath a vast banyan tree, with a distant temple. The cover reads Karma Never Forgets."
 tags: ["karma", "Sanatan Dharma", "samskara", "sanchita karma", "prarabdha karma", "agami karma", "Bhagavad Gita", "Mahabharata", "Krishna", "Draupadi"]
 faq:
   - q: "What does karma mean in Sanatan Dharma?"
