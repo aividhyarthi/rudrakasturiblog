@@ -1154,3 +1154,10 @@ https://www.southwala.com/panchangam/kochi/2027-01-28/	2026-12-14
 https://www.southwala.com/panchangam/tirupati/2027-01-28/	2026-12-14
 https://www.southwala.com/panchangam/vijayawada/2027-01-28/	2026-12-14
 https://www.southwala.com/panchangam/visakhapatnam/2027-01-28/	2026-12-14
+https://www.southwala.com/panchangam/bengaluru/2027-01-29/	2026-12-15
+https://www.southwala.com/panchangam/chennai/2027-01-29/	2026-12-15
+https://www.southwala.com/panchangam/hyderabad/2027-01-29/	2026-12-15
+https://www.southwala.com/panchangam/kochi/2027-01-29/	2026-12-15
+https://www.southwala.com/panchangam/tirupati/2027-01-29/	2026-12-15
+https://www.southwala.com/panchangam/vijayawada/2027-01-29/	2026-12-15
+https://www.southwala.com/panchangam/visakhapatnam/2027-01-29/	2026-12-15
